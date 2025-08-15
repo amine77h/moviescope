@@ -1,0 +1,362 @@
+ [
+        {
+            "id": 1,
+            "title": "Inception",
+            "year": 2010,
+            "rating": 8.8,
+            "image_url": "https://media.senscritique.com/media/000012872123/source_big/Inception.jpg",
+            "summary": "Inception (2010) is a critically acclaimed science fiction thriller directed and written by Christopher Nolan. The film stars Leonardo DiCaprio as Dom Cobb, a highly skilled \"extractor\" who specializes in entering the subconscious minds of his targets by invading their dreams to steal valuable secrets and information. This rare skill has made him a sought-after figure in the world of corporate espionage, but it has also made him a fugitive, separated from his family and haunted by guilt over the death of his wife, Mal.\n\nThe story kicks off when Cobb is offered a seemingly impossible mission by a powerful businessman: instead of stealing an idea, he must implant one deep into the subconscious of a rival in order to manipulate their decisions. This process is called \"inception,\" and it requires creating a multi-layered dream world so realistic that the target believes the idea is their own.\n\nTo pull off the job, Cobb assembles a team of specialists, including an architect who designs the dreamscapes, a forger who can take on other identities within dreams, and others with unique skills. Together, they navigate through complex layers of shared dreaming, where time dilates and the boundary between reality and illusion becomes dangerously blurred.\n\nAs they delve deeper into the subconscious, Cobb’s own troubled past and unresolved guilt threaten to sabotage the mission, blurring the lines between dreams and reality. The film explores themes of memory, loss, reality, and the power of the mind, all wrapped in intense action sequences and a gripping narrative structure.\n\nWith its innovative storytelling, stunning visual effects, and haunting score by Hans Zimmer, Inception challenges viewers to question what is real and what is imagined, making it a landmark film that continues to inspire and provoke discussion years after its release.",
+            "genre": "Sci-Fi"
+        },
+        {
+            "id": 2,
+            "title": "Matrix",
+            "year": 1999,
+            "rating": 8.7,
+            "image_url": "https://m.media-amazon.com/images/I/51EG732BV3L._AC_.jpg",
+            "summary": "The Matrix (1999) is a groundbreaking science fiction action film written and directed by the Wachowskis. The story centers around Thomas Anderson, a computer programmer who leads a double life as a hacker under the alias \"Neo.\" Neo feels that there is something fundamentally wrong with the world but cannot quite put his finger on it.\n\nHis suspicions are confirmed when he is contacted by Morpheus, a mysterious figure who reveals a shocking truth: the reality Neo knows is actually a simulated world called the Matrix, created by intelligent machines to keep humans trapped in a dream-like state while their bodies are used as an energy source. The real world is a dystopian wasteland controlled by these machines.\n\nMorpheus believes Neo is \"The One,\" a prophesied figure destined to free humanity from the Matrix. To do so, Neo must learn to bend the rules of this virtual reality, mastering superhuman abilities such as dodging bullets, manipulating time, and fighting with extraordinary skill.\n\nThe film combines intense martial arts action with philosophical questions about reality, consciousness, freedom, and control. It explores themes like the nature of perception, the power of choice, and the struggle against oppressive systems.\n\nWith its innovative visual effects, including the iconic “bullet time” slow-motion sequences, and its blend of cyberpunk aesthetics with deep philosophical underpinnings, The Matrix has become a cultural landmark that revolutionized the sci-fi genre and influenced countless films, games, and literature.",
+            "genre": "Action"
+        },
+        {
+            "id": 3,
+            "title": "Interstellar",
+            "year": 2014,
+            "rating": 8.6,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.im5LhZLOXi6bdq7jT_AyrAHaLI?pid=Api&P=0&h=180",
+            "summary": "Interstellar (2014) is an epic science fiction drama directed by Christopher Nolan that explores themes of love, survival, and the vast mysteries of space and time. The story is set in a dystopian future where Earth is struggling with severe environmental collapse — crops are failing, dust storms ravage the land, and humanity faces the threat of extinction.\n\nThe protagonist, Cooper, played by Matthew McConaughey, is a former NASA pilot and engineer turned farmer, raising his children with the hope of a better future. When mysterious gravitational anomalies lead Cooper to a secret NASA facility, he is recruited for a desperate mission: to travel through a newly discovered wormhole near Saturn in search of a habitable planet for humanity’s survival.\n\nCooper joins a team of astronauts on a journey across the galaxy to explore distant worlds, confronting the unknown dangers of space travel, relativity, and time dilation. Meanwhile, his young daughter Murph back on Earth struggles with feelings of abandonment and the mystery surrounding the strange phenomena connected to her father’s mission.\n\nThe film delves deeply into the emotional and scientific challenges of space exploration, combining cutting-edge astrophysics concepts with a human story about sacrifice, hope, and the bond between a father and his daughter. The visual effects are stunning, capturing the vastness and beauty of space, and the score by Hans Zimmer intensifies the emotional and epic scope of the story.\n\nInterstellar asks profound questions about humanity’s place in the universe, the limits of love across time and space, and the power of resilience in the face of extinction.",
+            "genre": "Sci-Fi"
+        },
+        {
+            "id": 4,
+            "title": "The Dark Knight",
+            "year": 2008,
+            "rating": 9.0,
+            "image_url": "https://m.media-amazon.com/images/S/pv-target-images/e9a43e647b2ca70e75a3c0af046c4dfdcd712380889779cbdc2c57d94ab63902.jpg",
+            "summary": "The Dark Knight (2008) is a critically acclaimed superhero thriller directed by Christopher Nolan and the second film in his Batman trilogy. The movie follows Bruce Wayne, aka Batman (played by Christian Bale), as he continues his fight to clean up Gotham City from crime and corruption.\n\nThis film elevates the superhero genre by introducing a darker, more complex narrative focused on morality, chaos, and justice. The central conflict pits Batman against his most infamous nemesis, the Joker, portrayed with chilling brilliance by Heath Ledger. The Joker is an anarchistic criminal mastermind whose sole purpose is to unleash chaos and challenge the very ideals Batman stands for.\n\nAs the Joker orchestrates a series of violent, unpredictable attacks on Gotham, Batman, along with District Attorney Harvey Dent and Police Lieutenant James Gordon, struggles to maintain order and protect the innocent. The story explores themes such as the thin line between heroism and vigilantism, the corrupting influence of power, and the ethical dilemmas faced when confronting evil.\n\nThe film is praised for its intense action sequences, gripping story, and especially Heath Ledger’s unforgettable and haunting performance as the Joker, which earned him a posthumous Academy Award. The Dark Knight’s complex characters and moral ambiguity raise deep questions about justice and sacrifice in a world teetering on the edge of chaos.",
+            "genre": "Action"
+        },
+        {
+            "id": 5,
+            "title": "Parasite",
+            "year": 2019,
+            "rating": 8.6,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.5t4DXNMwe1E-m_6IoUV4JgHaLH?pid=Api&P=0&h=180",
+            "summary": "Parasite (2019) is a South Korean dark comedy thriller directed by Bong Joon-ho that masterfully blends social satire, suspense, and drama. The film tells the story of the Kim family, who live in a small, dingy basement apartment struggling with poverty and unemployment. Their fortunes change when the son, Ki-woo, gets a tutoring job with the wealthy Park family.\n\nSeeing an opportunity, the Kims devise a clever plan to infiltrate the Parks’ luxurious home by securing jobs for each family member, all while hiding their true relationships. What begins as a clever con quickly spirals into a tense and unpredictable exploration of class division and human nature.\n\nParasite sharply critiques social inequality and the vast economic gap between the rich and poor, portraying how desperation and ambition drive people to extreme measures. The film balances moments of humor with intense suspense and shocking twists, creating a story that is both entertaining and thought-provoking.\n\nVisually, the film contrasts the cramped, dimly lit spaces of the Kims’ home with the bright, spacious, and pristine environment of the Parks, reinforcing the themes of division and disparity. The narrative skillfully unfolds layers of deception and hidden motives, revealing deeper truths about society and the characters themselves.\n\nWinner of the Palme d’Or at Cannes and multiple Academy Awards including Best Picture, Parasite is celebrated worldwide for its innovative storytelling, social commentary, and genre-blending style that challenges viewers to reflect on the structures of power and privilege in modern society.",
+            "genre": "Thriller"
+        },
+        {
+            "id": 6,
+            "title": "Avengers: Endgame",
+            "year": 2019,
+            "rating": 8.4,
+            "image_url": "https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_SY679_.jpg",
+            "summary": "Avengers: Endgame (2019) is a monumental superhero film directed by Anthony and Joe Russo, serving as the epic conclusion to over a decade of interconnected stories in the Marvel Cinematic Universe (MCU). The film picks up after the devastating events of Avengers: Infinity War, where the villain Thanos succeeded in wiping out half of all life in the universe with a snap of his fingers.\n\nThe surviving Avengers—Iron Man (Tony Stark), Captain America (Steve Rogers), Thor, Black Widow (Natasha Romanoff), Hulk (Bruce Banner), and others—are left shattered and desperate to undo the catastrophic damage. The story follows their desperate quest across time and space to collect the powerful Infinity Stones before Thanos can use them again, in order to reverse the snap and restore the vanished lives.\n\nEndgame combines high-stakes action, emotional character arcs, and moments of humor and heroism, culminating in an unforgettable final battle that brings together nearly every hero introduced in the MCU. The film explores themes of sacrifice, redemption, teamwork, and the personal costs of being a hero.\n\nThe emotional depth is especially strong as characters confront their past, make difficult choices, and say goodbye in ways that resonate deeply with audiences. The film also delivers fan-favorite moments and iconic scenes, including Captain America wielding Thor’s hammer and Iron Man’s ultimate sacrifice.\n\nAs both a thrilling action spectacle and a heartfelt farewell to beloved characters, Avengers: Endgame stands as a landmark in blockbuster filmmaking and a celebration of heroism in all its forms.",
+            "genre": "Action"
+        },
+        {
+            "id": 7,
+            "title": "Gladiator",
+            "year": 2000,
+            "rating": 8.5,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.RDG9TMk4G6j-SC6DNn86SQHaKj?pid=Api&P=0&h=180",
+            "summary": "Gladiator (2000) is an epic historical drama directed by Ridley Scott that tells a gripping tale of revenge, honor, and redemption set in the Roman Empire. The film stars Russell Crowe as Maximus Decimus Meridius, a loyal Roman general who is betrayed when the corrupt emperor Commodus murders his family and seizes the throne.\n\nStripped of his rank and forced into slavery, Maximus is sold as a gladiator, fighting for his survival in brutal arenas across the empire. Driven by a burning desire for justice and vengeance, he rises through the ranks of the gladiatorial games, becoming a symbol of hope and rebellion against tyranny.\n\nThe movie is celebrated for its powerful storytelling, epic battle scenes, and strong performances, especially Crowe’s portrayal of Maximus, which earned him an Academy Award for Best Actor. The story explores themes of loyalty, power, sacrifice, and the struggle to maintain one’s honor in a corrupt world.\n\nVisually stunning, Gladiator features intense combat sequences, authentic Roman settings, and a memorable score by Hans Zimmer and Lisa Gerrard that enhances the emotional depth and grandeur of the film.",
+            "genre": "Drama"
+        },
+        {
+            "id": 8,
+            "title": "The Lion King",
+            "year": 1994,
+            "rating": 8.5,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.-bunOA3zsdwiWQtec9tE2wHaLH?pid=Api&P=0&h=180",
+            "summary": "The Lion King (1994) is a beloved animated musical drama produced by Walt Disney Animation Studios. The film tells the coming-of-age story of Simba, a young lion cub destined to become king of the Pride Lands. Born into royalty, Simba idolizes his father, Mufasa, the wise and powerful king who teaches him about the “Circle of Life” — the delicate balance that sustains their world.\n\nHowever, Simba’s life takes a tragic turn when his treacherous uncle Scar orchestrates the death of Mufasa and convinces Simba that he is to blame, forcing the young lion to flee into exile. Alone and guilt-ridden, Simba grows up far from home, forming friendships with a carefree meerkat named Timon and a fun-loving warthog named Pumbaa.\n\nWith their support, Simba learns to embrace life’s joys and gains the courage to face his past. Ultimately, he returns to reclaim his rightful place as king and restore balance to the Pride Lands, confronting Scar in a dramatic battle.\n\nThe film is praised for its unforgettable characters, stunning animation, and iconic soundtrack featuring songs by Elton John and Tim Rice, such as “Circle of Life,” “Hakuna Matata,” and “Can You Feel the Love Tonight.”\n\nThe Lion King explores themes of responsibility, identity, family, and redemption, making it a timeless story that resonates with audiences of all ages.",
+            "genre": "Animation"
+        },
+        {
+            "id": 9,
+            "title": "Titanic",
+            "year": 1997,
+            "rating": 7.8,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.vzI8DZvPgr2Jl8ArffKJ2QHaK4?pid=Api&P=0&h=180",
+            "summary": "Titanic (1997) is a sweeping romantic drama directed by James Cameron, inspired by the real-life sinking of the RMS Titanic in 1912. The film tells the poignant love story of Jack Dawson, a free-spirited artist from a modest background, and Rose DeWitt Bukater, a young woman from an aristocratic family trapped in a suffocating engagement.\n\nThe two meet aboard the luxurious but ill-fated Titanic during its maiden voyage. Despite their different social classes, Jack and Rose form a deep and passionate bond that challenges the rigid societal norms of their time.\n\nAs the ship tragically strikes an iceberg and begins to sink, their love is put to the ultimate test amidst chaos, courage, and heartbreak. The film combines breathtaking visuals of the ship’s grandeur and disaster with an emotionally charged narrative about love, sacrifice, and survival.\n\nTitanic became a cultural phenomenon, praised for its epic storytelling, groundbreaking special effects, and iconic performances by Leonardo DiCaprio and Kate Winslet. The film won multiple Academy Awards, including Best Picture and Best Director.\n\nAt its core, Titanic is a timeless tale about the power of love against overwhelming odds and the fragility of human life.",
+            "genre": "Romance"
+        },
+        {
+            "id": 10,
+            "title": "Forrest Gump",
+            "year": 1994,
+            "rating": 8.8,
+            "image_url": "https://tse4.mm.bing.net/th/id/OIP.Jyg-EAm0bkeoRGNh8_-0igHaLH?pid=Api&P=0&h=180",
+            "summary": "Forrest Gump (1994) is a heartwarming and inspiring drama directed by Robert Zemeckis that follows the extraordinary life of Forrest Gump, played by Tom Hanks. Forrest is a kind-hearted man with a low IQ but an unwavering optimism and sincerity that leads him through a series of remarkable historical events in 20th-century America.\n\nDespite his intellectual challenges, Forrest’s simple outlook on life allows him to unintentionally influence and witness some of the most significant moments in American history — from playing college football, serving in the Vietnam War, meeting several U.S. presidents, to inspiring cultural trends. Throughout his journey, Forrest’s love for his childhood friend Jenny remains a central and touching thread.\n\nThe film blends humor, tragedy, and nostalgia, highlighting themes of destiny, innocence, perseverance, and the impact one life can have on the world. It’s celebrated for its innovative use of visual effects, integrating Forrest into archival footage, and for Tom Hanks’s heartfelt performance, which earned him an Academy Award for Best Actor.\n\nForrest Gump is remembered as a timeless story about the power of kindness, hope, and the unexpected ways life can unfold.",
+            "genre": "Drama"
+        },
+        {
+            "id": 11,
+            "title": "The Godfather",
+            "year": 1972,
+            "rating": 9.2,
+            "image_url": "https://m.media-amazon.com/images/I/41+eK8zBwQL._AC_.jpg",
+            "summary": "The Godfather (1972) is a landmark crime drama directed by Francis Ford Coppola, based on Mario Puzo’s bestselling novel. The film chronicles the powerful Corleone family, led by patriarch Vito Corleone (played by Marlon Brando), a Mafia don navigating the dangerous and complex world of organized crime in post-war America.\n\nThe story focuses on the transformation of Michael Corleone (Al Pacino), Vito’s youngest son, who initially wants nothing to do with the family’s criminal activities. However, after an assassination attempt on his father, Michael becomes deeply involved in the family business, gradually rising to power and becoming a ruthless leader.\n\nThe film explores themes of loyalty, power, family, and the moral ambiguities of justice and revenge. It’s renowned for its rich storytelling, memorable characters, and iconic scenes that have become deeply embedded in popular culture.\n\nThe Godfather is praised for its masterful direction, intense performances, and haunting score by Nino Rota. It remains one of the greatest films in cinema history, influencing countless films and series about crime and family dynamics.",
+            "genre": "Crime"
+        },
+        {
+            "id": 12,
+            "title": "Star Wars: A New Hope",
+            "year": 1977,
+            "rating": 8.6,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.jv5956Qm9mTd4gPmXJBobwHaJ4?pid=Api&P=0&h=180",
+            "summary": "Star Wars: Episode IV – A New Hope (1977), directed by George Lucas, is the iconic space opera that launched the legendary Star Wars franchise. The film follows the journey of Luke Skywalker, a young farm boy on the desert planet of Tatooine, who dreams of adventure beyond his mundane life.\n\nLuke’s destiny changes when he discovers a secret message hidden in a droid, R2-D2, calling for help from Princess Leia, a leader of the Rebel Alliance fighting against the tyrannical Galactic Empire. With the guidance of the wise Jedi Knight Obi-Wan Kenobi, and the help of charismatic allies like smuggler Han Solo, co-pilot Chewbacca, and the droids C-3PO and R2-D2, Luke embarks on a mission to rescue Leia and overthrow the Empire.\n\nThe film combines thrilling space battles, lightsaber duels, and memorable characters with timeless themes of good versus evil, hope, and heroism. Its groundbreaking special effects, imaginative world-building, and John Williams’s legendary musical score have made A New Hope a cultural phenomenon and a cornerstone of modern cinema.\n\nThe story sets the stage for a galaxy-spanning saga filled with adventure, friendship, and the struggle for freedom.\n\n",
+            "genre": "Sci-Fi"
+        },
+        {
+            "id": 13,
+            "title": "Jurassic Park",
+            "year": 1993,
+            "rating": 8.1,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.NwJ_fpEAw_rJ0f8xZCCYwQHaLN?pid=Api&P=0&h=180",
+            "summary": "Jurassic Park (1993) is a thrilling science fiction adventure directed by Steven Spielberg, based on Michael Crichton’s novel. The film centers on a groundbreaking theme park filled with genetically cloned dinosaurs, created by billionaire John Hammond. He invites a group of experts—including paleontologists Dr. Alan Grant and Dr. Ellie Sattler, mathematician Ian Malcolm, and his own grandchildren—to preview the park before its grand opening.\n\nThe excitement quickly turns to terror when the park’s security systems fail, and the dinosaurs break free, putting everyone’s lives in grave danger. The film expertly blends cutting-edge special effects and animatronics with suspenseful storytelling, creating some of the most iconic and memorable moments in cinema history.\n\nJurassic Park explores themes of scientific hubris, nature’s unpredictability, and the consequences of playing god. The thrilling action sequences and awe-inspiring visuals are complemented by John Williams’s unforgettable musical score, heightening the tension and wonder.\n\nThe movie revolutionized visual effects and set new standards for blockbuster filmmaking, inspiring a long-running franchise and captivating audiences worldwide.\n\n",
+            "genre": "Adventure"
+        },
+        {
+            "id": 14,
+            "title": "The Shawshank Redemption",
+            "year": 1994,
+            "rating": 9.3,
+            "image_url": "https://m.media-amazon.com/images/I/51NiGlapXlL._AC_.jpg",
+            "summary": "The Shawshank Redemption (1994), directed by Frank Darabont and based on a novella by Stephen King, is a powerful drama about hope, friendship, and the resilience of the human spirit. The story follows Andy Dufresne (Tim Robbins), a successful banker who is wrongfully convicted of murdering his wife and her lover. Sentenced to two consecutive life terms at the Shawshank State Penitentiary, Andy must adapt to the harsh realities of prison life.\n\nOver the years, Andy befriends Ellis “Red” Redding (Morgan Freeman), a seasoned inmate known for his resourcefulness. Through intelligence, patience, and quiet determination, Andy earns the trust of guards and the warden, eventually becoming instrumental in managing the prison’s financial affairs. But behind his calm demeanor, Andy harbors a secret plan for freedom.\n\nThe film explores deep themes such as injustice, perseverance, and the enduring power of hope. It contrasts the corrupt and oppressive environment of Shawshank with the inner strength of those who refuse to let their spirit be broken.\n\nPraised for its masterful storytelling, emotional depth, and unforgettable performances, The Shawshank Redemption has become one of the most beloved films in cinema history. Its final act delivers one of the most satisfying and inspirational endings ever put on screen.\n\n",
+            "genre": "Drama"
+        },
+        {
+            "id": 15,
+            "title": "The Avengers",
+            "year": 2012,
+            "rating": 8.0,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.iAsDFqwmY2RZZVAt9kiojwHaLH?pid=Api&P=0&h=180",
+            "summary": "The Avengers (2012), directed by Joss Whedon, is a landmark superhero film that unites Marvel’s most iconic heroes for the first time on the big screen. The story follows Nick Fury, director of the peacekeeping organization S.H.I.E.L.D., who assembles a team of extraordinary individuals — Iron Man (Tony Stark), Captain America (Steve Rogers), Thor, Hulk (Bruce Banner), Black Widow (Natasha Romanoff), and Hawkeye (Clint Barton) — to face an unprecedented threat.\n\nThe villainous Loki, Thor’s adoptive brother, arrives on Earth with an alien army intent on conquering the planet. The Avengers must overcome their differences, personal struggles, and egos to work together as a team and stop Loki’s destructive plans.\n\nFilled with high-stakes action, witty banter, and memorable character moments, The Avengers successfully blends multiple storylines into a cohesive, thrilling narrative. The film explores themes of teamwork, responsibility, and heroism, setting a new standard for ensemble superhero movies.\n\nIts critical and commercial success launched the Marvel Cinematic Universe into a new era and paved the way for many sequels and interconnected films.",
+            "genre": "Action"
+        },
+        {
+            "id": 16,
+            "title": "Finding Nemo",
+            "year": 2003,
+            "rating": 8.1,
+            "image_url": "http://img2.wikia.nocookie.net/__cb20130420022756/disney/images/b/ba/Finding_Nemo-_2003.jpg",
+            "summary": "Finding Nemo (2003) is a heartwarming animated adventure produced by Pixar Animation Studios and directed by Andrew Stanton. The film follows Marlin, an overly cautious clownfish, who becomes overprotective of his only son, Nemo, after losing his wife and other eggs to a barracuda attack.\n\nWhen Nemo is captured by a scuba diver and placed in a fish tank in a dentist’s office, Marlin embarks on an epic journey across the ocean to rescue him. Along the way, he teams up with Dory, a friendly but forgetful blue tang fish whose optimism balances Marlin’s anxiety. Together, they face numerous challenges, from encounters with sharks and jellyfish to navigating through a field of dangerous mines.\n\nMeanwhile, Nemo proves his own bravery by plotting an escape from the fish tank with the help of his new aquatic friends.\n\nThe film beautifully blends humor, adventure, and emotion, exploring themes of parental love, trust, and letting go. Its vibrant underwater animation, memorable characters, and touching story have made Finding Nemo a beloved classic for audiences of all ages.",
+            "genre": "Animation"
+        },
+        {
+            "id": 17,
+            "title": "The Prestige",
+            "year": 2006,
+            "rating": 8.5,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.xGo7mnPyGwWQmoIymNnr1QHaK-?pid=Api&P=0&h=180",
+            "summary": "The Prestige (2006) is a gripping psychological thriller directed by Christopher Nolan, centered around the intense rivalry between two Victorian-era magicians, Robert Angier (Hugh Jackman) and Alfred Borden (Christian Bale). Both men are obsessed with creating the ultimate magic trick, leading them down a dark path filled with deception, obsession, and sacrifice.\n\nAs the competition escalates, each magician employs increasingly dangerous and ethically questionable methods to outdo the other. The film explores themes of obsession, the cost of ambition, identity, and the blurred line between reality and illusion.\n\nWith its intricate, non-linear storytelling and suspenseful twists, The Prestige keeps viewers guessing until the very end. The haunting score and atmospheric cinematography add to the mysterious and tense mood throughout the film.",
+            "genre": "Mystery"
+        },
+        {
+            "id": 18,
+            "title": "The Silence of the Lambs",
+            "year": 1991,
+            "rating": 8.6,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.0mNQMB9AoZl6MraYWcEASgHaLH?pid=Api&P=0&h=180",
+            "summary": "The Silence of the Lambs (1991) is a chilling psychological thriller directed by Jonathan Demme, based on Thomas Harris’s novel. The film follows Clarice Starling, a young FBI trainee tasked with interviewing the incarcerated cannibalistic serial killer Dr. Hannibal Lecter to gain insight into capturing another serial murderer known as Buffalo Bill.\n\nThe tense dynamic between Clarice (played by Jodie Foster) and Lecter (Anthony Hopkins) forms the heart of the movie, blending psychological manipulation, suspense, and a deep dive into the minds of predators and investigators alike. Lecter’s eerie intelligence and charisma make him one of cinema’s most unforgettable villains.\n\nThe film explores themes of fear, trauma, and the pursuit of justice, all while maintaining an atmosphere of mounting dread and tension. It won multiple Academy Awards, including Best Picture, Best Director, Best Actor, and Best Actress, and remains a classic in the thriller and horror genres.",
+            "genre": "Thriller"
+        },
+        {
+            "id": 19,
+            "title": "Back to the Future",
+            "year": 1985,
+            "rating": 8.5,
+            "image_url": "https://tse4.mm.bing.net/th/id/OIP.UtIdzfX1j2TRa8UmW5-ZbwHaLH?pid=Api&P=0&h=180",
+            "summary": "Back to the Future (1985) is a beloved sci-fi adventure comedy directed by Robert Zemeckis. The film follows teenager Marty McFly, played by Michael J. Fox, who accidentally travels back in time from 1985 to 1955 using a time machine built by the eccentric scientist Doc Brown.\n\nStranded in the past, Marty meets his young parents before they are married and inadvertently disrupts their meeting, risking his own existence. With the help of Doc Brown, Marty must repair history by ensuring his parents fall in love while finding a way to return to his own time.\n\nThe movie combines humor, thrilling time-travel adventures, and memorable characters, exploring themes of fate, family, and the impact of choices. Its imaginative story, iconic DeLorean time machine, and catchy soundtrack have made Back to the Future a timeless classic that spawned two sequels and a lasting cultural legacy.",
+            "genre": "Sci-Fi"
+        },
+        {
+            "id": 20,
+            "title": "The Departed",
+            "year": 2006,
+            "rating": 8.5,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.v-d7uAsU9JzCbRuRTr5KEAHaLH?pid=Api&P=0&h=180",
+            "summary": "The Departed (2006) is a gripping crime thriller directed by Martin Scorsese, inspired by the Hong Kong film Infernal Affairs. Set in Boston, the story follows two men on opposite sides of the law whose lives become dangerously intertwined.\n\nBilly Costigan (Leonardo DiCaprio) is an undercover cop tasked with infiltrating the powerful Irish mob led by crime boss Frank Costello (Jack Nicholson). At the same time, Colin Sullivan (Matt Damon), a trusted member of the Massachusetts State Police, is secretly working as a mole for Costello. As both sides tighten their investigations, each man races to uncover the other’s identity before being exposed.\n\nThe film explores themes of loyalty, identity, betrayal, and the moral ambiguity of good versus evil. Packed with tense twists, sharp dialogue, and brutal confrontations, The Departed keeps audiences on edge until its shocking conclusion.\n\nPraised for its powerhouse performances, masterful direction, and intricate storytelling, the film won four Academy Awards, including Best Picture and Best Director, cementing its place as one of the best crime dramas of modern cinema.\n\n",
+            "genre": "Crime"
+        },
+        {
+            "id": 21,
+            "title": "Whiplash",
+            "year": 2014,
+            "rating": 8.5,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.GTL06kACqWUqYJLsXXh_eAHaJQ?pid=Api&P=0&h=180",
+            "summary": "Whiplash (2014) is an intense drama directed by Damien Chazelle that explores the fierce and often brutal relationship between an ambitious jazz drummer, Andrew Neiman (played by Miles Teller), and his ruthless instructor, Terence Fletcher (J.K. Simmons). Andrew dreams of becoming one of the greats in his prestigious music conservatory, but Fletcher’s relentless pursuit of perfection pushes him to physical and emotional limits.\n\nThe film delves into themes of ambition, discipline, sacrifice, and the cost of greatness. Fletcher’s teaching methods are harsh and sometimes abusive, designed to push Andrew beyond his comfort zone, raising questions about the price of success and the fine line between motivation and cruelty.\n\nWith gripping performances, especially from J.K. Simmons who won an Academy Award for Best Supporting Actor, and electrifying jazz sequences, Whiplash captivates audiences with its raw energy and psychological tension, culminating in a powerful, unforgettable finale.",
+            "genre": "Drama"
+        },
+        {
+            "id": 22,
+            "title": "Guardians of the Galaxy",
+            "year": 2014,
+            "rating": 8.0,
+            "image_url": "https://m.media-amazon.com/images/I/51Qvs9i5a%2BL._AC_.jpg",
+            "summary": "Guardians of the Galaxy (2014) is a vibrant and humorous space adventure directed by James Gunn. The film follows a ragtag group of unlikely heroes who come together to protect a powerful orb from falling into the hands of the villainous Ronan the Accuser.\n\nThe team includes Peter Quill, aka Star-Lord (Chris Pratt), a charismatic and witty human who was abducted from Earth as a child; Gamora (Zoe Saldana), a deadly assassin seeking redemption; Drax the Destroyer (Dave Bautista), driven by vengeance; Rocket, a wise-cracking genetically modified raccoon; and Groot, a gentle, tree-like alien with a limited vocabulary.\n\nTogether, they form an unconventional family, facing danger with humor, heart, and epic action sequences set to an iconic 1970s and ’80s soundtrack. The film balances thrilling sci-fi adventure with themes of friendship, trust, and finding one’s place in the universe.\n\nGuardians of the Galaxy stands out for its colorful characters, witty dialogue, and fresh tone, making it a beloved and unique entry in the Marvel Cinematic Universe.",
+            "genre": "Action"
+        },
+        {
+            "id": 23,
+            "title": "The Grand Budapest Hotel",
+            "year": 2014,
+            "rating": 8.1,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.Aye73bCN91ZxDxUduYVfXAHaLH?pid=Api&P=0&h=180",
+            "summary": "The Grand Budapest Hotel (2014) is a whimsical and visually stunning comedy-drama directed by Wes Anderson. The film tells the story of Gustave H., a charming and meticulous concierge of a famous European hotel during the 1930s, and his loyal lobby boy, Zero Moustafa.\n\nWhen Gustave is framed for the murder of a wealthy dowager whose valuable painting he was entrusted to protect, the two embark on a quirky and adventurous journey involving a family feud, a stolen masterpiece, and the looming threat of war.\n\nKnown for its meticulous set design, symmetrical compositions, and vibrant color palette, the film creates a unique, almost storybook-like atmosphere. It blends humor, satire, and nostalgia, exploring themes of friendship, loyalty, and the fading elegance of a bygone era.\n\nThe ensemble cast includes Ralph Fiennes, Adrien Brody, Willem Dafoe, and many others, delivering memorable performances that complement Anderson’s distinctive style.",
+            "genre": "Comedy"
+        },
+        {
+            "id": 24,
+            "title": "Inglourious Basterds",
+            "year": 2009,
+            "rating": 8.3,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.UUTU2s3VFvFrXvYz3II_LwHaLH?pid=Api&P=0&h=180",
+            "summary": "Inglourious Basterds (2009) is a bold and stylized war film directed by Quentin Tarantino. Set during World War II, the film weaves multiple storylines centered around a group of Jewish-American soldiers known as \"The Basterds,\" led by the ruthless Lieutenant Aldo Raine (played by Brad Pitt). Their mission is to instill fear in the Nazi regime by brutally targeting and killing Nazi soldiers.\n\nParallel to their story is that of Shosanna Dreyfus, a French-Jewish cinema owner whose family was slaughtered by the Nazis. She plots a daring revenge plan against high-ranking Nazi officials who are attending the premiere of a propaganda film at her theater.\n\nThe movie combines Tarantino’s signature sharp dialogue, dark humor, and intense violence with a revisionist history approach, creating an alternative narrative to WWII events. It explores themes of revenge, courage, and the power of storytelling.\n\nFeaturing standout performances from Christoph Waltz as the chillingly charismatic Colonel Hans Landa (which earned him an Oscar), the film is praised for its suspenseful pacing, memorable characters, and stylistic flair.",
+            "genre": "War"
+        },
+        {
+            "id": 25,
+            "title": "La La Land",
+            "year": 2016,
+            "rating": 8.0,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.G5oqKg8wV68-t5yVE1PGRgHaNK?pid=Api&P=0&h=180",
+            "summary": "La La Land (2016) is a vibrant romantic musical directed by Damien Chazelle that celebrates dreams, love, and the bittersweet nature of ambition. The film follows Mia (Emma Stone), an aspiring actress working as a barista, and Sebastian (Ryan Gosling), a passionate jazz pianist struggling to keep his musical dreams alive.\n\nThe two meet in Los Angeles and fall in love, supporting each other’s aspirations while facing the harsh realities of pursuing a career in the arts. As opportunities arise, their relationship is tested by the sacrifices and compromises needed to achieve their dreams.\n\nBlending classic Hollywood musical traditions with modern storytelling, La La Land dazzles with colorful cinematography, graceful choreography, and a memorable jazz-infused score by Justin Hurwitz. Its opening and closing sequences are particularly celebrated for their visual and emotional impact.\n\nThe film explores themes of love versus ambition, the cost of success, and the fleeting nature of certain relationships, leaving audiences with a poignant mix of joy and melancholy. Winning six Academy Awards, including Best Director and Best Actress, La La Land stands as a modern cinematic classic.",
+            "genre": "Musical"
+        },
+        {
+            "id": 26,
+            "title": "The Social Network",
+            "year": 2010,
+            "rating": 7.7,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.HNeCjkZ10ynB76usU09hcQHaLH?pid=Api&P=0&h=180",
+            "summary": "The Social Network (2010) is a sharp and fast-paced drama directed by David Fincher, chronicling the controversial creation of Facebook and the legal battles that followed. The film centers on Mark Zuckerberg (Jesse Eisenberg), a Harvard student whose brilliant but socially awkward personality drives him to create what would become the world’s most influential social media platform.\n\nInspired by a breakup and spurred by an idea from classmates Cameron and Tyler Winklevoss, Zuckerberg—along with his friend Eduardo Saverin—launches “The Facebook.” As the site’s popularity explodes, tensions rise, leading to disputes over ownership, betrayal among friends, and lawsuits from those claiming their ideas were stolen.\n\nWritten by Aaron Sorkin, the screenplay is filled with rapid-fire dialogue, sharp wit, and an exploration of themes such as ambition, friendship, greed, and the cost of success. The film’s nonlinear narrative interweaves depositions with flashbacks, creating a compelling and layered storytelling structure.\n\nPraised for its performances, especially Eisenberg’s portrayal of Zuckerberg and Andrew Garfield as Saverin, along with Trent Reznor and Atticus Ross’s haunting score, The Social Network stands as both a thrilling legal drama and a cultural snapshot of the digital age’s dawn.\n\n",
+            "genre": "Biography"
+        },
+        {
+            "id": 27,
+            "title": "The Wolf of Wall Street",
+            "year": 2013,
+            "rating": 8.2,
+            "image_url": "https://tse4.mm.bing.net/th/id/OIP.nD0bSYw8p5fA4TgrVih-IAHaJ4?pid=Api&P=0&h=180",
+            "summary": "The Wolf of Wall Street (2013) is a wild, energetic, and darkly comedic biographical crime film directed by Martin Scorsese. Based on the memoir of Jordan Belfort, it chronicles his meteoric rise from an ambitious young stockbroker to the head of a corrupt, high-rolling financial empire.\n\nJordan (played by Leonardo DiCaprio) starts at a small brokerage firm but quickly discovers the power of aggressive sales tactics and market manipulation. Founding his own company, Stratton Oakmont, he amasses immense wealth through fraudulent penny stock schemes. With his loyal partner Donnie Azoff (Jonah Hill) and a team of equally unscrupulous brokers, Jordan dives into a life of excessive luxury, drug abuse, outrageous parties, and moral decay.\n\nThe film is both a cautionary tale and a satirical exploration of greed, ambition, and the intoxicating lure of power. Known for its high-octane pacing, breaking-the-fourth-wall narration, and outrageous humor, it pushes boundaries with scenes that are as absurd as they are revealing about the excesses of Wall Street culture in the 1990s.\n\nDiCaprio’s performance, combined with Scorsese’s kinetic direction, makes The Wolf of Wall Street a modern classic about the corrupting influence of money—and the cost of chasing wealth at any price.\n\n",
+            "genre": "Biography"
+        },
+        {
+            "id": 28,
+            "title": "Deadpool",
+            "year": 2016,
+            "rating": 8.0,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.-0yFihrkEsTBYO5ej4QCpwAAAA?pid=Api&P=0&h=180",
+            "summary": "Deadpool (2016) is a wildly irreverent and self-aware superhero film directed by Tim Miller. It follows Wade Wilson, a former special forces operative turned mercenary, who undergoes a rogue experiment that leaves him with accelerated healing powers but severe physical scars. Adopting the alter ego Deadpool, he uses his newfound abilities to seek revenge on the man who nearly destroyed his life.\n\nKnown for breaking the fourth wall, dark humor, and meta-commentary on superhero tropes, Deadpool stands out from traditional superhero movies with its R-rated content, graphic action, and rapid-fire wit. Ryan Reynolds delivers a charismatic and hilarious performance, perfectly capturing the character’s sarcastic and unpredictable nature.\n\nThe film blends action, comedy, and romance as Deadpool pursues his love interest Vanessa while battling foes with a mix of irreverence and deadly skill. Its success revitalized interest in adult-oriented superhero films and expanded the possibilities of the genre.",
+            "genre": "Action"
+        },
+        {
+            "id": 29,
+            "title": "Avatar",
+            "year": 2009,
+            "rating": 7.8,
+            "image_url": "https://m.media-amazon.com/images/I/41kTVLeW1CL._AC_.jpg",
+            "summary": "Avatar (2009) is an epic science-fiction adventure directed by James Cameron, renowned for its groundbreaking visual effects and immersive world-building. Set in the mid-22nd century, the story follows Jake Sully (Sam Worthington), a paraplegic former Marine who is sent to the lush alien moon Pandora as part of the Avatar Program. Through a genetically engineered Na’vi body, Jake is able to walk again and integrate with the native Na’vi people.\n\nInitially tasked with gathering intelligence to help a human corporation exploit Pandora’s rich mineral resources, Jake becomes torn between his orders and his growing bond with the Na’vi, especially Neytiri (Zoe Saldaña). As he learns their culture and spirituality, he begins to see the devastating impact of humanity’s greed on the moon’s fragile ecosystem.\n\nVisually stunning and richly detailed, Avatar pushed the limits of 3D technology and CGI, creating an alien world teeming with vibrant flora, majestic creatures, and floating mountains. The film explores themes of environmentalism, colonialism, and the conflict between technological progress and nature’s harmony.\n\nWinning three Academy Awards and becoming the highest-grossing film of its time, Avatar remains a landmark achievement in cinematic spectacle and immersive storytelling.",
+            "genre": "Sci-Fi"
+        },
+        {
+            "id": 30,
+            "title": "The Hobbit",
+            "year": 2012,
+            "rating": 7.8,
+            "image_url": "https://m.media-amazon.com/images/I/51Qvs9i5a%2BL._AC_.jpg",
+            "summary": "The Hobbit: An Unexpected Journey (2012), directed by Peter Jackson, is the first installment in the film adaptation of J.R.R. Tolkien’s beloved fantasy novel. The story follows Bilbo Baggins, a quiet and comfort-loving hobbit from the Shire, who is unexpectedly swept into an epic quest by the wizard Gandalf and a company of thirteen dwarves led by Thorin Oakenshield.\n\nTheir mission is to reclaim the dwarves’ homeland and treasure from the fearsome dragon Smaug. Along the journey, Bilbo encounters magical creatures, trolls, elves, and faces numerous dangers, discovering courage and resourcefulness he never knew he had.\n\nThe film combines sweeping landscapes, elaborate costumes, and thrilling adventure sequences, continuing the rich Middle-earth saga begun by The Lord of the Rings trilogy. It explores themes of bravery, friendship, and the hero’s journey in a fantastical world filled with wonder and peril.",
+            "genre": "Adventure"
+        },
+        {
+            "id": 31,
+            "title": "Fight Club",
+            "year": 1999,
+            "rating": 8.8,
+            "image_url": "https://m.media-amazon.com/images/I/51v5ZpFyaFL._AC_.jpg",
+            "summary": "Fight Club (1999), directed by David Fincher and based on the novel by Chuck Palahniuk, is a dark and provocative psychological drama that explores themes of identity, consumerism, and rebellion. The story follows an unnamed narrator (Edward Norton), a disillusioned office worker suffering from insomnia, who forms an underground fight club with the charismatic and anarchic Tyler Durden (Brad Pitt).\n\nAs their fight club grows into a subversive anti-establishment movement, the narrator’s grip on reality begins to unravel, revealing shocking twists about his own identity and the nature of the rebellion itself.\n\nKnown for its gritty style, intense performances, and philosophical depth, Fight Club challenges societal norms and questions the search for meaning in a materialistic world. Its iconic lines and imagery have cemented it as a cult classic with a lasting impact on pop culture.\n\n",
+            "genre": "Drama"
+        },
+        {
+            "id": 32,
+            "title": "The Lion King 2",
+            "year": 1998,
+            "rating": 6.5,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.PZ1yYgGobouwdIwg3HQjCwHaLG?pid=Api&P=0&h=180",
+            "summary": "The Lion King II: Simba’s Pride (1998) is the direct-to-video sequel to Disney’s classic The Lion King. The film continues the story of Simba’s reign as king of the Pride Lands and focuses on his daughter, Kiara.\n\nKiara, curious and independent, struggles with her royal responsibilities and eventually befriends Kovu, a young lion from a rival pride exiled by Scar. Their friendship blossoms into a forbidden romance, echoing themes of unity and reconciliation as they navigate the long-standing feud between their families.\n\nThe movie explores themes of forgiveness, understanding, and breaking the cycle of hatred. While maintaining the musical and emotional charm of the original, it adds new characters and songs, delivering a heartfelt tale about love and peace.\n\nThough it didn’t have a theatrical release, The Lion King II remains popular among fans and expands the rich world of the Pride Lands.\n\n",
+            "genre": "Animation"
+        },
+        {
+            "id": 33,
+            "title": "Black Panther",
+            "year": 2018,
+            "rating": 7.3,
+            "image_url": "https://tse4.mm.bing.net/th/id/OIP._V4ZCZ8UOuRb5XVYMtF12AHaK-?pid=Api&P=0&h=180",
+            "summary": "Black Panther (2018), directed by Ryan Coogler, is a groundbreaking Marvel superhero film that blends action, cultural depth, and Afrofuturism. The story follows T’Challa (Chadwick Boseman), who returns to his technologically advanced African nation of Wakanda after the death of his father to take his rightful place as king.\n\nHis reign is challenged by the appearance of Erik Killmonger (Michael B. Jordan), a formidable rival with a personal vendetta and a vision for using Wakanda’s power to arm the oppressed around the world. As the conflict intensifies, T’Challa must confront questions of leadership, heritage, and the responsibility of power.\n\nRenowned for its rich world-building, vibrant costumes, and celebration of African culture, Black Panther became a cultural phenomenon. It broke box office records, received critical acclaim, and earned three Academy Awards for costume design, production design, and original score — the first superhero film to be nominated for Best Picture.",
+            "genre": "Action"
+        },
+        {
+            "id": 34,
+            "title": "Joker",
+            "year": 2019,
+            "rating": 8.4,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.vtCWnOKXQruHlMMUhWp2TAHaLY?pid=Api&P=0&h=180",
+            "summary": "Joker (2019), directed by Todd Phillips, is a dark psychological thriller that reimagines the origin of one of DC Comics’ most iconic villains. The film follows Arthur Fleck (Joaquin Phoenix), a struggling and mentally ill comedian in Gotham City, who faces relentless hardship, social isolation, and cruelty from those around him.\n\nAs Arthur’s life spirals downward, his fragile mental state deteriorates, leading to a violent transformation into the infamous criminal mastermind known as the Joker. The film is a gritty character study that explores themes of mental illness, societal neglect, and the thin line between victim and villain.\n\nJoaquin Phoenix’s haunting performance earned him the Academy Award for Best Actor, and the movie became both a critical and commercial success. Its unsettling tone, powerful score, and provocative social commentary sparked widespread discussion, cementing Joker as one of the most impactful films of the decade.",
+            "genre": "Crime"
+        },
+        {
+            "id": 35,
+            "title": "The Revenant",
+            "year": 2015,
+            "rating": 8.0,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.fC2uZZnvIhp1yKI5sjM4xwHaLH?pid=Api&P=0&h=180",
+            "summary": "The Revenant (2015), directed by Alejandro González Iñárritu, is a gritty survival drama inspired by true events. The film follows frontiersman Hugh Glass (Leonardo DiCaprio) as he is left for dead after a brutal bear attack during an expedition in the American wilderness in the 1820s.\n\nStruggling against the harsh elements, injuries, and hostile terrain, Glass embarks on a relentless quest for survival and revenge against those who betrayed him, especially John Fitzgerald (Tom Hardy), who abandoned him. The film is a visceral exploration of human endurance, resilience, and the primal will to live.\n\nShot with natural lighting and immersive cinematography by Emmanuel Lubezki, The Revenant is praised for its stunning visuals, intense performances, and realistic portrayal of wilderness hardship. Leonardo DiCaprio’s portrayal earned him his first Academy Award for Best Actor.",
+            "genre": "Adventure"
+        },
+        {
+            "id": 36,
+            "title": "Spider-Man: Homecoming",
+            "year": 2017,
+            "rating": 7.4,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.TyTz02DojiDf_25SppFKOwHaKy?pid=Api&P=0&h=180",
+            "summary": "Spider-Man: Homecoming (2017), directed by Jon Watts, is a fresh take on the iconic Marvel superhero, focusing on Peter Parker’s life as a high school student balancing the challenges of adolescence with his secret identity as Spider-Man.\n\nFollowing the events of Captain America: Civil War, Peter (Tom Holland) is eager to prove himself as a worthy member of the Avengers under the mentorship of Tony Stark (Robert Downey Jr.). However, his impatience leads him into conflict with the Vulture (Michael Keaton), a cunning arms dealer who uses stolen alien technology to build dangerous weapons.\n\nThe film blends superhero action with coming-of-age comedy, offering a lighter, more youthful tone compared to previous Spider-Man adaptations. It was praised for its humor, relatable teen drama, and Tom Holland’s charismatic performance, marking a successful integration of Spider-Man into the Marvel Cinematic Universe.\n\n",
+            "genre": "Action"
+        },
+        {
+            "id": 37,
+            "title": "Gravity",
+            "year": 2013,
+            "rating": 7.7,
+            "image_url": "https://tse3.mm.bing.net/th/id/OIP.IYT30IVy7RLX9JR4PxalHwHaLH?pid=Api&P=0&h=180",
+            "summary": "Gravity (2013), directed by Alfonso Cuarón, is a gripping science-fiction thriller that follows Dr. Ryan Stone (Sandra Bullock), a medical engineer on her first space mission, and veteran astronaut Matt Kowalski (George Clooney) as they survive a catastrophic accident in orbit. When debris from a destroyed satellite damages their shuttle, they are stranded in space with limited oxygen and dwindling hope of rescue.\n\nThe film is a tense, immersive experience, known for its groundbreaking visual effects and long, uninterrupted shots that create a realistic depiction of the vast and unforgiving environment of space. It explores themes of survival, isolation, and human resilience in the face of overwhelming odds.\n\nGravity received critical acclaim, winning seven Academy Awards including Best Director and Best Visual Effects, and is celebrated for its emotional depth and technical mastery.\n\n",
+            "genre": "Sci-Fi"
+        },
+        {
+            "id": 38,
+            "title": "Wonder Woman",
+            "year": 2017,
+            "rating": 7.4,
+            "image_url": "https://tse1.mm.bing.net/th/id/OIP.xbqQ6LIzaETiQ75o1n-m7QHaJ4?pid=Api&P=0&h=180",
+            "summary": "Wonder Woman (2017), directed by Patty Jenkins, is a groundbreaking superhero film that introduces Diana Prince (Gal Gadot), an Amazonian princess raised on the hidden island of Themyscira. Trained as a fierce warrior, Diana leaves her sheltered home to enter the world of humans during World War I after meeting the pilot Steve Trevor (Chris Pine).\n\nDetermined to stop the ongoing war and bring peace, Diana discovers her divine powers and true destiny. The film blends mythological elements with a heartfelt coming-of-age story, emphasizing themes of heroism, compassion, and empowerment.\n\nWonder Woman was widely praised for its inspiring portrayal of a female superhero, compelling action sequences, and emotional depth, marking a significant moment in the representation of women in superhero cinema.\n\n",
+            "genre": "Action"
+        },
+        {
+            "id": 39,
+            "title": "Frozen",
+            "year": 2013,
+            "rating": 7.4,
+            "image_url": "https://m.media-amazon.com/images/I/51K8ouYrHeL._AC_.jpg",
+            "summary": "Frozen (2013) is a beloved animated musical fantasy produced by Walt Disney Animation Studios. The story centers on two royal sisters in the kingdom of Arendelle: Elsa, who possesses magical ice powers she struggles to control, and Anna, her optimistic and brave younger sister.\n\nWhen Elsa accidentally unleashes an eternal winter on their kingdom, she isolates herself, fearing she’ll harm others. Anna embarks on a daring journey with the rugged ice harvester Kristoff, his loyal reindeer Sven, and the comical snowman Olaf to find Elsa and bring back summer.\n\nThe film is celebrated for its empowering themes of love, self-acceptance, and sisterhood, as well as its catchy soundtrack, including the iconic song “Let It Go.” Its stunning animation, memorable characters, and emotional story have made Frozen a modern Disney classic.",
+            "genre": "Animation"
+        },
+        {
+            "id": 40,
+            "title": "The Martian",
+            "year": 2015,
+            "rating": 8.0,
+            "image_url": "https://tse2.mm.bing.net/th/id/OIP.u_WiJeMBOORrQ2xXUBqQIAHaLH?pid=Api&P=0&h=180",
+            "summary": "The Martian (2015), directed by Ridley Scott, is a thrilling science-fiction survival story based on Andy Weir’s novel. The film follows astronaut Mark Watney (Matt Damon), who is mistakenly presumed dead and left behind on Mars during a manned mission.\n\nUsing his ingenuity, scientific knowledge, and sheer determination, Mark battles the harsh Martian environment to survive while attempting to communicate with NASA and find a way back to Earth. Meanwhile, a global effort is launched to rescue him.\n\nThe film balances suspense, humor, and inspiring human resilience, showcasing the power of science and teamwork. It received critical acclaim for its realistic depiction of space exploration, engaging story, and strong performance by Damon.",
+            "genre": "Sci-Fi"
+        }
+    ]

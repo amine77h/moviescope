@@ -1,0 +1,73 @@
+.movie-detail {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 35px 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1b2735, #090a0f);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1), 0 8px 60px rgba(0, 0, 0, 0.6);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.movie-detail img {
+  border-radius: 16px;
+  max-width: 400px;
+  width: 100%;
+  margin-bottom: 25px;
+  box-shadow: 0 0 20px #ff5edf, 0 0 30px #04c8de;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.movie-detail img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px #ff5edf, 0 0 50px #04c8de;
+}
+
+.movie-detail h2 {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+  color: #ffe0fd;
+}
+
+.movie-detail p {
+  font-size: 1.15rem;
+  color: #dcdcdc;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.movie-detail .movie-meta {
+  font-size: 1rem;
+  color: #a0c4ff;
+  margin-bottom: 15px;
+}
+
+.movie-detail .movie-rating {
+  display: inline-block;
+  font-size: 1.5rem;
+  color: #ffd700;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .movie-detail {
+    padding: 25px 20px;
+  }
+  .movie-detail h2 { font-size: 2rem; }
+  .movie-detail p { font-size: 1rem; }
+  .movie-detail img { max-width: 300px; }
+}
+
+@media (max-width: 480px) {
+  .movie-detail {
+    padding: 20px 15px;
+  }
+  .movie-detail h2 { font-size: 1.7rem; }
+  .movie-detail p { font-size: 0.95rem; }
+  .movie-detail img { max-width: 250px; }
+}
